@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Brigitta 👋
 
-<!--
-**krbrigi/krbrigi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Tester transitioning from architecture to software quality assurance.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Selenium
+- Pytest
+- SQL
+- API Testing
+- Git & GitHub
+- Linux & Docker
+
+Currently working on:
+
+- SauceDemo Test Automation Framework
+- ISTQB Foundation preparation
+
+## Connect with me
+
+www.linkedin.com/in/szulovszkybrigitta
